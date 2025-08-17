@@ -1,0 +1,74 @@
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+th, td {
+  padding: 18px 22px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+th {
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+tbody tr:hover {
+  background: rgba(142, 197, 252, 0.2);
+  transition: background 0.3s ease;
+}
+
+td {
+  vertical-align: top;
+}
+
+/* Image + description stacked */
+.img-desc {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.img-desc img {
+  width: 160px;
+  height: auto;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.img-desc img:hover {
+  transform: scale(1.05);
+}
+
+.desc {
+  font-size: 0.95rem;
+  color: #333;
+  text-align: center;
+  line-height: 1.5;
+  max-width: 240px;
+  font-style: italic;
+}
+
+/* Price styling */
+.price {
+  font-weight: bold;
+  color: #e63946;
+  font-size: 1.1rem;
+}
